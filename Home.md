@@ -5,7 +5,7 @@
 * Prio 1, then prio 2, then prio 3
 * Create unit tests if applicable
 * If fixed, assign ticket to David/Cédric and assign a "to be validated" label.
-* David/Cédric closes the ticket
+* David/Gilbert closes the ticket
 
 ## Issues assignment
 
